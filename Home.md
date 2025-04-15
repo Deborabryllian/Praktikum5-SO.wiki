@@ -36,6 +36,7 @@ Mon Sep 23 > PS1=”\t > “
 10:10:20 > PS1=”Saya=\u > “
 Saya=mahasiswa > PS1=”\w >”
 ~ > PS1=\h >”
+
 ![no2](https://github.com/user-attachments/assets/a0faa4ed-82bc-433c-bd7c-fc3c51b4a508)
 
 3. Logout
@@ -43,6 +44,7 @@ Edit file .bash_logout, tampilkan pesan dan tahan selama 5 detik, sebelum ekseku
 Echo “Terima kasih atas sesi yang diberikan”
 Sleep 5
 clear
+
 ![no3](https://github.com/user-attachments/assets/3bf4d63b-0971-4950-8bbb-5f722a219eae)
 
 4. Bash script
@@ -64,6 +66,7 @@ $ ./p1.sh ; ./p3.sh ; ./p2.sh
 $ ./p1.sh &
 $ ./p1.sh $ ./p2.sh & ./p3.sh &
 $ ( ./p1.sh ; ./p3.sh ) &
+
 ![no4](https://github.com/user-attachments/assets/c47a242e-71fc-4573-8cf3-a8a6368c1fb5)
 ![no4 (2)](https://github.com/user-attachments/assets/66343bcf-55ca-4268-8c59-607845c3584e)
 ![no4 (3)](https://github.com/user-attachments/assets/09b5d991-412b-434d-bd8a-e350904b9f00)
@@ -88,6 +91,7 @@ $ bg
 d. Stop program background dengan utilitas kil
 $ ps x
 $ kill [Nomor PID]
+
 ![no5](https://github.com/user-attachments/assets/28a6c350-9515-4b32-aefb-28375d4cc67e)
 
 6. History
@@ -102,4 +106,5 @@ d. Ulangi instruksi pada history bufer nomor 150
 $ !150
 e. Ulangi instruksi dengan prefix “ls”
 $ !ls
+
 ![no6](https://github.com/user-attachments/assets/0ffe87ee-c7f2-41f0-9f97-bd04d9c7c9cd)
